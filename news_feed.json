@@ -1,6 +1,210 @@
 {
   "news": [
     {
+      "id": "545bcac55ec9494d4820b79e64b1864e",
+      "title": "Anthropic: Nearly every scenario in Anthropic's new paper",
+      "description": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028.",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+      "fullArticleLink": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "type": "news",
+      "categories": [
+        "General AI"
+      ],
+      "pubDate": "2026-12-13T04:24:54.331123Z"
+    },
+    {
+      "id": "59a665cb4e1da89360d734bce7a4b62b",
+      "title": "Real-world business test shows leading AI agents still",
+      "description": "Andon Labs gave three leading AI models $1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales. Gemini misrepresented an account holder's identity.",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
+      "fullArticleLink": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Startup"
+      ],
+      "pubDate": "2026-12-13T04:24:25.184789Z"
+    },
+    {
+      "id": "a9efcbf1cfc9f4df8d59f702dfd83050",
+      "title": "Molmo 3 brings open-source 3D spatial understanding",
+      "description": "Molmo 3 is an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. It beats larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller.",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
+      "fullArticleLink": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Robotics"
+      ],
+      "pubDate": "2026-12-13T04:24:10.569021Z"
+    },
+    {
+      "id": "30bdca2992a4b898d2f9acc58ee88c4b",
+      "title": "Britain's AI safety watchdog laid out its first",
+      "description": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder.",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
+      "fullArticleLink": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Security"
+      ],
+      "pubDate": "2026-12-13T04:24:04.767882Z"
+    },
+    {
+      "id": "df339cd043c381708f313617428c9254",
+      "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping",
+      "description": "Jakub Pachocki is worried that unchecked development could lead to AI systems that are smarter than people. Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years.",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+      "fullArticleLink": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Hardware",
+        "Security"
+      ],
+      "pubDate": "2026-12-13T04:22:59.072762Z"
+    },
+    {
+      "id": "2c0989a30aa978e7e13670b763283322",
+      "title": "AI\u2019s cryptography scare exposed a communication problem",
+      "description": "A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. As dress rehearsals go, it was a disaster. The saga began when a researcher at MIT hosted a closed-door meeting at MIT in November where top researchers in cryptography discussed new research that Anthropic had sent over. The next day, Anthropic released the paper and its ( underwhelming ) results.",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+      "fullArticleLink": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Hardware",
+        "Security"
+      ],
+      "pubDate": "2026-12-13T04:22:46.346320Z"
+    },
+    {
+      "id": "f9c16bf31afaa5fdf5fcd6f045b1abc6",
+      "title": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
+      "description": "Two groups have filed a human rights complaint with the United Nations over OpenAI's emissions. The complaint alleges that the company\u2019s rapid development of AI will contribute to climate change. It is the first public-facing one of its kind targeting a tech company over the climate impact of AI. The company has not, to date, released any public modeling of its greenhouse gas emissions or other detailed environmental information.",
+      "imageUrl": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/191:100/w_1280,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
+      "fullArticleLink": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Hardware"
+      ],
+      "pubDate": "2026-12-13T04:21:43.418268Z"
+    },
+    {
+      "id": "bb3636459e26729709974f018646c50b",
+      "title": "OpenAI \u2018Power Users\u2019 are driving up water",
+      "description": "OpenAI releases its most detailed report on its water and energy use to date. The company says it is an attempt to set the record straight with an updated methodology. The analysis looks at the energy and water use of a random sample of 0.1 percent of all ChatGPT and Codex queries sent during July of this year. The median query uses just 0.002 milliliters of water on site, but a query in the top 90th percentile uses 1 milliliter, or about a fifth of a teaspoon.",
+      "imageUrl": "https://media.wired.com/photos/6b18168cfb467321a63eb98b/191:100/w_1280,c_limit/120826-OpenAI%20Water%20Usage.jpg",
+      "fullArticleLink": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "type": "news",
+      "categories": [
+        "LLM"
+      ],
+      "pubDate": "2026-12-13T04:21:16.337953Z"
+    },
+    {
+      "id": "bc569b2f268db1a031e18a92b5e65264",
+      "title": "Nvidia just issued a slew of new warnings",
+      "description": "Nvidia filed its delayed quarterly 10-Q report with the SEC on Wednesday. The company issued 11 beefy risk factor warnings in this report, compared to the three it had from the previous quarter. The tone of some of these risks changed from outlining potential problems to acknowledging existing problems. Nvidia generated 37% of its revenue for this quarter from international sales, it said.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+      "fullArticleLink": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Hardware",
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-13T04:21:03.625369Z"
+    },
+    {
+      "id": "52ae5c8c9134cc3084c1bc1419fccce3",
+      "title": "Nscale\u2019s Anthropic data center on hold as Nvidia's",
+      "description": "Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing. The halt comes as Nvidia rethinks its data center financing strategy. The chip company has frequently served as a backstop for deals, earning it the \u201cBank of Nvidia\u201d nickname. Nscale hopes to close on new financing in the first quarter, though \u201ccurrent market conditions are causing it to take more time\u201d.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
+      "fullArticleLink": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Hardware",
+        "Startup"
+      ],
+      "pubDate": "2026-12-13T04:20:21.700198Z"
+    },
+    {
+      "id": "186609de096cc42c4962c786e0114330",
+      "title": "Instinct brings its AI agent to Google Messages",
+      "description": "Instinct is bringing its AI agent to Google\u2019s Messages app, where it will support RCS, or Rich Communication Services. The new RCS functionality is rolling out first to users in the U.S., with plans to add RCS support globally \u2018soon\u201d The expansion means Instinct can take advantage of RCS features like high-res photos, typing indicators, and read receipts.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+      "fullArticleLink": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Startup"
+      ],
+      "pubDate": "2026-12-13T04:19:59.513015Z"
+    },
+    {
+      "id": "46ba075175e6125cf254810a42a586fe",
+      "title": "Gemini in Chrome can now automatically apply saved",
+      "description": "Gemini in Chrome can now automatically apply saved skills when they\u2019re relevant to the web page and the task at hand. You can now chat with Gemini to create a skill, and add reference files alongside your instructions. The updates are rolling out to Chrome desktop users across all regions and languages where Gemini is available. Google says you just have to describe what you want them to do to create skills by chatting with Gemini.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+      "fullArticleLink": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Hardware",
+        "Startup"
+      ],
+      "pubDate": "2026-12-13T04:19:47.372808Z"
+    },
+    {
+      "id": "45455fdaf1b070fb0f60c781712946ed",
+      "title": "Google engineer resigns over \u2018reckless pace",
+      "description": "Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. Klingner said his resignation was \u201cbecause the company broke its promise not to develop AI for autonomous weapons\u201d Klingner joins a growing list of AI lab workers who have departed this year over concerns that companies are pushing the boundaries of safe behavior and racing toward a world where humans are no longer in control of AI.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+      "fullArticleLink": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Robotics",
+        "Hardware",
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-13T04:19:34.366183Z"
+    },
+    {
+      "id": "136128ebb1eeeef6135c63c3f40e7faf",
+      "title": "Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+      "description": "Nvidia CEO Jensen Huang testified before the House Intelligence Committee. He said the company will adopt an \u201cend-to-end compliance business model when delivering Nvidia AI infrastructure. Huang said that the changes will \u201c[give Nvidia] visibility into where every system is and who is using it\u201d Huang maintains that he did not suspect Megaspeed of diverting chips to China. The U.S. government suspects that the business was involved in diverting advanced Nvidia chips.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "fullArticleLink": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Hardware",
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-13T04:19:20.992569Z"
+    },
+    {
+      "id": "2b52324bc70ff2751eded96823e789ff",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "description": "WSJ: Sales of OpenAI\u2019s enterprise product missed company revenue target by 42%. Sales to corporate customers only grew a reported 1% month-over-month, while its consumer business grew 6%. Possible reasons for the reported slowdown include price cuts introduced earlier this year, and a lackluster launch of GPT 6.2. CEO Sam Altman recently said, \u201cClearly, there was stuff people didn\u2019t like about 6.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+      "fullArticleLink": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Startup"
+      ],
+      "pubDate": "2026-12-13T04:18:24.633175Z"
+    },
+    {
       "id": "15c2d5922e994d9d74d1a36d47d38bc9",
       "title": "SAP plans to cut at least 10,000 jobs",
       "description": "SAP is preparing to eliminate at least 10,000 positions as part of a sweeping AI restructuring. Every department has been asked to identify savings, with product development, engineering, and sales taking the biggest hit. SAP declined to comment on the potential cuts, saying only that it reviews its organizational structure on an ongoing basis. In Germany, where about a quarter of SAP's workforce is based, a job guarantee runs through 2028.",
@@ -15736,197 +15940,6 @@
         "Security"
       ],
       "pubDate": "2026-08-17T13:04:18.132213Z"
-    },
-    {
-      "id": "d6631010d1ccd0e3bdc3b55010d1de24",
-      "title": "Smart routes is a system for development",
-      "description": "The problem of route optimization with realistic constraints is becoming extremely relevant in the face of global urban population growth. We demonstrate that for problem of size 50 deep learning and classical heuristic solutions became close to SCIP exact solution but requires less time. For problems with size 100, SCIP methods around 13 times slower that neural and classical. heuristics with the same route cost and on around 50% worse for the first feasible solution on the same time.",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.14140",
-      "type": "news",
-      "categories": [
-        "General AI"
-      ],
-      "pubDate": "2026-08-17T13:04:06.878214Z"
-    },
-    {
-      "id": "2eadcbf10aeb9e7a1249628359dcfd67",
-      "title": "Overcoming Shortcut Learning in Graph Neural Networks through",
-      "description": "Graph Neural Networks (GNNs) can solve prediction tasks by unintentionally exploiting shortcuts. These shortcuts compromise reliability in out-of-distribution tasks. We introduce XIGL, an architecture-agnostic human-in-the-loop strategy for removing such shortcuts from GNNs. Expert users can provide tailored corrective feedback, which helps deconfound the model, we say. We showcase the effectiveness of XigL, including both existing and proposed explanation-based strategies, on several GNN architectures.",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.14121",
-      "type": "news",
-      "categories": [
-        "General AI"
-      ],
-      "pubDate": "2026-08-17T13:03:54.792884Z"
-    },
-    {
-      "id": "8a52079f8e0aa987b4083a3736837ee9",
-      "title": "QUASAR: Lowering the Loss Floor of Quantization-Aware Training",
-      "description": "QUASAR is a QAT method that continuously performs lightweight, loss-aware reconstruction in the training loop to lower the loss floor and improve the resulting low-bit model. At 2 bits, it improves average accuracy across eight tasks by 3.5-4.3 percentage points over strong QAT and PTQ baselines. The method modifies only the training procedure and supports standard deployment formats, including integer quantization and NVFP4.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.13966",
-      "type": "news",
-      "categories": [
-        "LLM"
-      ],
-      "pubDate": "2026-08-17T13:03:42.507983Z"
-    },
-    {
-      "id": "187b7a09dfecba7d434c1b341171c500",
-      "title": "Probabilistic indirect models for undrained shear strength: addressing",
-      "description": "Study uses CLAY/10/7490 global database to develop probabilistic indirect models to predict su based on Atterberg limits and piezocone cone penetration (CPTU) measurements. The model is built by integrating a multi-head attention (MHA) mechanism into an artificial neural network (ANN) to enhance information extraction from limited data. The proposed MN-enhanced MHA-PNN model substantially outperforms other models in both prediction accuracy and uncertainty quantification.",
-      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.13934",
-      "type": "news",
-      "categories": [
-        "General AI"
-      ],
-      "pubDate": "2026-08-17T13:03:29.119911Z"
-    },
-    {
-      "id": "c8ca15465465b5bfe84cfd48949dfad3",
-      "title": "Geometric Filtering of LLM-Generated Samples for Few-Shot Text",
-      "description": "Large language models can generate synthetic training data for text classification, but quality of generated samples is heterogeneous. We propose a geometric filtering framework that evaluates each LLM-generated sample by its Euclidean distance to real class examples in a sentence embedding space. A soft weighting mechanism transforms filter scores into sample weights for classifier training. The approach generalizes to named entity recognition (+9.26pp, 100% win rate) without filter modification, and is robust across 5 LLMs from 4 providers.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.13866",
-      "type": "news",
-      "categories": [
-        "LLM"
-      ],
-      "pubDate": "2026-08-17T13:03:04.709777Z"
-    },
-    {
-      "id": "77b72c5e78b2b794294e8dce9a0be685",
-      "title": "Federated Prompt Learning: A Unified Framework, Empirals Analysis",
-      "description": "Large language models (LLMs) have become core components of cloud-based intelligent services in academia and industry. Federated learning (FL) offers a decentralized training paradigm that enables clients to collaboratively train a learning model without sharing raw data. This paper presents a comprehensive survey of federated prompt learning (FPL) to review recent advances in integrating the federated learning paradigm and large language models. It also discusses security, privacy, robustness, and system challenges, along with key future research directions.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.13844",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Security"
-      ],
-      "pubDate": "2026-08-17T13:02:51.837331Z"
-    },
-    {
-      "id": "7d69f3b38c872d220a395374e8081679",
-      "title": "CutClean: Neural Network Pruning for Privacy-Preserving Inference",
-      "description": "Neumatic networks are increasingly deployed in high-stakes applications with growing privacy leakage concerns. We show that this privacy leakage can occur even in the absence of representation imbalances that lead to traditional dataset biases. We propose CutClean, a privacy-aware pruning method that allows to reduce privacy information flow through the network, while increasing its sparsity. Our approach employs auxiliary linear privacy heads placed at each network's block to quantify information leakage, and applies increasing levels of sparsity to remove the private attribute leakage.",
-      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.13773",
-      "type": "news",
-      "categories": [
-        "Security"
-      ],
-      "pubDate": "2026-08-17T13:01:37.788142Z"
-    },
-    {
-      "id": "3ce75cbdf8aa50bdf486ff1c1c96a5d8",
-      "title": "SAGE: Surrogate-gradient Adaptation via Attention-Guided Entropy",
-      "description": "Spiking neural networks offer an energy-efficient alternative to conventional deep neural networks by exploiting sparse event-driven computation. SAGE estimates block-level uncertainty from normalized self-attention entropy and uses this signal to adapt the surrogate-gradient slope during training while leaving the inference model unchanged. By modulating only the training-time surrogate parameter, the proposed method preserves the original architecture and deployment cost while improving optimization flexibility. Experiments on CIFAR-10/100 demonstrate SAGE achieves improved accuracy over fixed-surrogate baselines.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.13702",
-      "type": "news",
-      "categories": [
-        "LLM"
-      ],
-      "pubDate": "2026-08-17T13:01:09.945400Z"
-    },
-    {
-      "id": "14ebb725af7ecd7e0d105cbdac0f9d2f",
-      "title": "From BERT to Frontier Agents: Eight Years",
-      "description": "Between October 2018 and July 2026 AI models progressed from simple systems like BERT to massive agents that solve complex math and write software. The ability to resolve real coding issues improved by nearly six times per year since late 2024. During this time costs dropped sharply with OpenAIs budget model GPT 5 point 6 Luna matching flagship capabilities for just one to six dollars per million tokens beating older versions at a fraction of the price.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.13675",
-      "type": "news",
-      "categories": [
-        "LLM"
-      ],
-      "pubDate": "2026-08-17T13:00:44.131339Z"
-    },
-    {
-      "id": "a8faed1db0f562752ac0e036e15baf0b",
-      "title": "Don't Claim Benchmark-Oriented Optimization Improves General Coding Cap",
-      "description": "Post-training papers, model cards, and blog posts often treat scores on a small set of coding benchmarks as evidence of broad coding capability. We argue that optimization for these benchmarks leads to measuring task-specific performance. We conclude that a small number of benchmarks is insufficient for evaluating diverse models under benchmark optimization pressure. We encourage the community to use holistic evaluation - holistic assessment for frontier models, multi-task suites for research, and human-in-the-loop studies for narrow task applications. Finally, we argue for creating a capability taxonomy and sustained benchmark maintenance.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.13566",
-      "type": "news",
-      "categories": [
-        "LLM"
-      ],
-      "pubDate": "2026-08-17T13:00:29.981991Z"
-    },
-    {
-      "id": "b24034661cf24e4b10afd27bf4298e57",
-      "title": "Top mathematicians say LLMs are strong calculators but",
-      "description": "Mathematicians Timothy Gowers and Peter Sarnak credit large language models with serious math skills but see hard limits for genuinely new ideas. Gowers argues current models are good at combining known methods and trying many search paths but lack intuition to pick the few productive routes in a vast search space. DeepMind researcher Tom Zahavy pins the bottleneck on \"manipulative abduction,\" the ability to invent new foundational assumptions with no linguistic precedent.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/07/neural_network_math-2-1200x670.png",
-      "fullArticleLink": "https://the-decoder.com/top-mathematicians-say-llms-are-strong-calculators-but-poor-creative-thinkers/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware"
-      ],
-      "pubDate": "2026-08-17T01:50:11.887849Z"
-    },
-    {
-      "id": "9eeacf6b78b6dd6218f6848794b849e1",
-      "title": "Anthropic CEO says AI backlash is \u2018fundamentally",
-      "description": "Anthropic CEO says AI backlash is \u2018fundamentally a crisis of trust\u2019 Dario Amodei says he's been painting an overly pessimistic picture of artificial intelligence and how it might shape the future. He says the public has a negative view of AI and he agreed that \u201cthis is a big problem.\u201d But he said that ordinary people don't trust companies, governments, or the tech industry and always suspect that we are cooking up some new way to screw them over.",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2261514463.jpg?w=1024",
-      "fullArticleLink": "https://techcrunch.com/2026/08/16/anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of-trust/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware",
-        "Security",
-        "Startup"
-      ],
-      "pubDate": "2026-08-17T01:49:47.977740Z"
-    },
-    {
-      "id": "30514dd888ea36f4401edc9b92ac9eb4",
-      "title": "Mark Zuckerberg\u2019s AI future is in the works",
-      "description": "Mark Zuckerberg published a 6,500 word essay this week declaring that \u201cThe Future is for Everyone\u201d and painting an optimistic picture of a future powered by AI. On the latest episode of TechCrunch\u2019s Equity podcast, Kirsten Korosec, Rebecca Bellan, and Anthony Ha discussed why not everyone is buying Mark Zuckerberg's vision. The problem, however, is Zuckerberg and Meta's history.",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2239280474.jpg?resize=1200,800",
-      "fullArticleLink": "https://techcrunch.com/2026/08/16/why-people-arent-buying-mark-zuckerbergs-ai-future/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware",
-        "Security",
-        "Startup"
-      ],
-      "pubDate": "2026-08-17T01:49:31.351214Z"
-    },
-    {
-      "id": "7430ad56634d75f96ac27c8711820bbd",
-      "title": "Stripe will reportedly acquire AI gateway startup OpenRouter",
-      "description": "Bloomberg: Stripe will reportedly acquire AI gateway startup OpenRouter for $7B+. The company helps customers select different AI models to perform different tasks, depending on their specific needs and budget. The Wall Street Journal reported last month that Stripe and the startup were in acquisition talks. A Stripe spokesperson told TechCrunch that the company does not comment on rumors or speculation. At the time, CEO Alex Atallah described the company as the equivalent of Stripe for AI.",
-      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/04/Stripe-resized.webp?resize=1200,674",
-      "fullArticleLink": "https://techcrunch.com/2026/08/16/stripe-will-reportedly-acquire-ai-gateway-startup-openrouter-for-7b/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Security",
-        "Startup"
-      ],
-      "pubDate": "2026-08-17T01:49:18.196671Z"
-    },
-    {
-      "id": "8129b64e641b3242b3cedba899a219de",
-      "title": "One in five US workers now delegates tasks",
-      "description": "Survey by Epoch AI found 20 percent of employed Americans hand off at least one task to AI that a human used to do. One in five working adults in the US says AI now handles one task that used to go to a coworker or outside contractor. Survey shows a link between how much AI does and how much time workers say they save. Survey: 66 percent of AI output gets used unchanged or with only minor tweaks; 6 percent gets heavily reworked or mostly rewritten.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/08/Epoch-AI-Umfrage-KI-am-Arbeitsplatz-1200x670.png",
-      "fullArticleLink": "https://the-decoder.com/one-in-five-us-workers-now-delegates-tasks-to-ai-instead-of-colleagues-survey-finds/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware"
-      ],
-      "pubDate": "2026-08-16T12:56:18.069241Z"
     }
   ]
 }
