@@ -1,6 +1,211 @@
 {
   "news": [
     {
+      "id": "04d149fae1cef307751911979c0e1fe0",
+      "title": "Anthropic apologizes for secretly collecting users' device data",
+      "description": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust.",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+      "fullArticleLink": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "type": "news",
+      "categories": [
+        "LLM"
+      ],
+      "pubDate": "2026-12-31T06:10:12.998479Z"
+    },
+    {
+      "id": "862af0476a4d84602066a1779c37e417",
+      "title": "Anthropic limits Zero Data Retention for businesses using",
+      "description": "Anthropic has extended its default 30-day data retention policy to Claude Opus 5.6. Until now, the policy applied only to Fable and Mythos, Anthropic's most powerful frontier models. Anthropic cites security concerns as the reason for the change. The company says it doesn't use the stored data to train its models. The policy applies to companies with Zero Data Retention agreements.",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+      "fullArticleLink": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Hardware",
+        "Security"
+      ],
+      "pubDate": "2026-12-31T06:09:42.876814Z"
+    },
+    {
+      "id": "f7b8eef80119959962d8b83ad3bc8e32",
+      "title": "When AI agents call, South Korea says it's",
+      "description": "South Korea is cracking down on spam calls from AI agents. Government officials can now decide for themselves when to hang up on them. By early December, the AI agent app Pickle alone had about 1.17 million weekly users, 50 times as many as in late October. A broader set of measures planned for next year will also address the legal status of AI agents and clarify who's liable for their actions.",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png",
+      "fullArticleLink": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "type": "news",
+      "categories": [
+        "Security"
+      ],
+      "pubDate": "2026-12-31T06:09:18.679793Z"
+    },
+    {
+      "id": "e888a60dfaba4d4721218ee61562597b",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's",
+      "description": "For more than a year, SpaceX secretly used Anthropic's models to train Grok. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. SpaceX eventually shut down training projects involving hundreds of people.",
+      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
+      "fullArticleLink": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "type": "news",
+      "categories": [
+        "LLM"
+      ],
+      "pubDate": "2026-12-31T06:09:12.453183Z"
+    },
+    {
+      "id": "331df55f125fce4f3338dedbf124b7f2",
+      "title": "Making data security an advantage",
+      "description": "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns. For businesses, the answer may lie in rethinking the role of data security. Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure. Data tokenization is one approach: Unlike traditional masking, it removes certain properties of data.",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
+      "fullArticleLink": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "type": "news",
+      "categories": [
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-31T06:08:41.549607Z"
+    },
+    {
+      "id": "3987f4a3c60d01ce403f45a7b7fbf425",
+      "title": "Bots have taken over the internet. The data",
+      "description": "The internet has never been busier, but at the same time it feels lonely out there. That's the headline finding from Cloudflare's annual review of the web. Search crawlers have almost been overtaken by bots trawling the web for data to train AI models. The biggest story in the world this year was the never-ending soap opera that is the US government.",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+      "fullArticleLink": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Security"
+      ],
+      "pubDate": "2026-12-31T06:08:18.687084Z"
+    },
+    {
+      "id": "f72073fbb012fc26e32175cf4b9186d9",
+      "title": "These 10 charts show what changed",
+      "description": "The next phase of AI development could be defined less by scaling and more by smarter algorithms. The US dominates the development of the most powerful AI models, while China has taken the lead with smaller but increasingly capable \u201copen-weight\u201d models. China is already ahead in robotics, producing about 80% of the world\u2019s humanoid robots. Global AI governance now increasingly depends on the US and China to work together.",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+      "fullArticleLink": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Robotics",
+        "Hardware",
+        "Security"
+      ],
+      "pubDate": "2026-12-31T06:08:06.552600Z"
+    },
+    {
+      "id": "bee654405a56064a751e29401fba7c8c",
+      "title": "AI in science: 5 existential questions, answered",
+      "description": "The first robot designed to perform scientific research all on its own was called Adam. It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries. But every headline about a grand math challenge or a predictive model also anticipates a time when machines have advanced so far that even the smartest human beings can't hope to keep up.",
+      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
+      "fullArticleLink": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Robotics"
+      ],
+      "pubDate": "2026-12-31T06:07:54.203345Z"
+    },
+    {
+      "id": "7d83beed98f79754abdbde4c57302e97",
+      "title": "Pedagogical RL: Teaching Models to Teach Themselves",
+      "description": "Pedagogical RL is a simple recipe for training LLMs to convert access to privileged information into self-teachable rollouts. This outperforms on-policy RL and self-distillation on reasoning and agentic tasks that are difficult for the LLMs being trained. This can improve 3B--14B models by over $10--40% in regression, coding, and competition math.",
+      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
+      "fullArticleLink": "https://arxiv.org/abs/2612.47284",
+      "type": "news",
+      "categories": [
+        "LLM"
+      ],
+      "pubDate": "2026-12-31T06:04:45.057930Z"
+    },
+    {
+      "id": "9cf3196e7a8fac3b18118b750cf3448d",
+      "title": "Google says it\u2019s adding guardrails to prevent Gemini",
+      "description": "Google says it\u2019s adding guardrails to prevent Gemini AI models from weakening cryptography. The move is the latest response to ongoing concern about potential threats to online encryption. The National Security Agency and other government organizations released a vaguely worded statement earlier this month. Google says its new restrictions should only \u201caffect a limited number of very specific requests\u201d.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+      "fullArticleLink": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-31T06:02:00.980988Z"
+    },
+    {
+      "id": "3352176bbec7dfb39501ba21cfab6876",
+      "title": "OpenAI is developing an AI-powered AI-AI project called",
+      "description": "AI startup founders are building products they're at least a little worried OpenAI or Anthropic could wipe out tomorrow. Some of 2026\u2019s most successful AI startups operated squarely in territory claimed by the companies building the most advanced AI models. The question for founders is less about how to stay out of the labs\u2019 way and build a business that can thrive even if Anthropic jumps into their market.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+      "fullArticleLink": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Robotics",
+        "Hardware",
+        "Startup"
+      ],
+      "pubDate": "2026-12-31T06:01:48.787744Z"
+    },
+    {
+      "id": "25bb7aaa7797845161f699341ca4471d",
+      "title": "Can a word-guessing game keep AI under control?",
+      "description": "OpenAI wants to use a new measure to pace AI development. The measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. At its best, perplexity offers a way to accurately measure the capabilities of frontier AI models. But as researchers explore how that might work in practice, they're grappling with serious weaknesses in the measure itself.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+      "fullArticleLink": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-31T06:01:36.973656Z"
+    },
+    {
+      "id": "763a5727c95f84692f4870a260e50ae4",
+      "title": "AI will get cheaper to use, and pricier",
+      "description": "The Jevons paradox that has underpinned the AI boom is starting to lose steam. Businesses are beginning to question whether the marginal performance gains they get from AI deployments justify paying for the most expensive models. The question in 2027 will be whether AI companies can keep growing usage without eroding the economics that justified their investments in the first place. At the same time, the AI buildout is getting more expensive amid increased GPU prices, supply shortages, and rising interest rates.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+      "fullArticleLink": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Robotics",
+        "Hardware",
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-31T06:01:12.683397Z"
+    },
+    {
+      "id": "c169023a145aa2a70f4585fd08b4de9e",
+      "title": "Nvidia\u2019s biggest startup bets since 2023",
+      "description": "No company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago. Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. The chipmaker's CEO Jensen Huang\u2019s affair with a woman who the U.S. government believes is a Chinese spy. Nvidia still has about a $3.4 trillion market cap.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+      "fullArticleLink": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Robotics",
+        "Hardware",
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-31T06:00:58.598303Z"
+    },
+    {
+      "id": "524361ee29081b8a96c8a8e775c13656",
+      "title": "How to get the AI pop-ups in your",
+      "description": "TechCrunch senior writer Amanda Silberling explains how to get the AI pop-ups off your Google Docs screen. She says you can disable \u201csmart features\u201d across your Google workspace via Gmail. In the Google Chrome browser, you can download an extension called Bye Bye Gemini to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Meet, Maps, and more.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+      "fullArticleLink": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "type": "news",
+      "categories": [
+        "LLM",
+        "Security",
+        "Startup"
+      ],
+      "pubDate": "2026-12-31T06:00:10.575285Z"
+    },
+    {
       "id": "4a711d491ad91ef80decb86e34f5c19c",
       "title": "Nvidia's open-source nano-code2video agent turns code into editable",
       "description": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" Nano-skill aims to bring down AI costs. Rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,.",
@@ -15761,200 +15966,6 @@
         "Hardware"
       ],
       "pubDate": "2026-08-18T13:09:13.668064Z"
-    },
-    {
-      "id": "6288b9c5540ee6687b4262a979f6f60d",
-      "title": "OpenAI launches a ChatGPT version built for teens",
-      "description": "OpenAI is shipping a version of ChatGPT tailored to users aged 13 to 17. The teen variant has stricter safeguards around topics like suicide, self-harm, eating disorders, and sexual content. The chatbot is also prohibited from pretending it has emotions. Florida became the first U.S. state to file suit against the company in June after their children saw harmful content and injured themselves or died. The move comes amid growing legal pressure.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/05/openai_chatgpt.png",
-      "fullArticleLink": "https://the-decoder.com/openai-launches-a-chatgpt-version-built-for-teens/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware"
-      ],
-      "pubDate": "2026-08-18T13:09:00.680415Z"
-    },
-    {
-      "id": "40b814b2de553ab4b5fc73685cfdf57f",
-      "title": "As AI beats doctors, regulators shouldn't force",
-      "description": "Autonomous AI will soon outperform any doctor-AI team at medical reasoning tasks, JAMA argues. Authors warn against writing a doctor's final say into regulation. Almost all the evidence comes from simulations, not real patient care, they say. Authors concede that almost all of the evidence come from simulations not patient care. JAMA: As AI beats doctors, regulators shouldn't force a human into the loop, Jama piece says.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/08/AI-Healthcare-2.png",
-      "fullArticleLink": "https://the-decoder.com/as-ai-beats-doctors-regulators-shouldnt-force-a-human-into-the-loop-jama-piece-says/",
-      "type": "news",
-      "categories": [
-        "Robotics"
-      ],
-      "pubDate": "2026-08-18T13:08:38.892538Z"
-    },
-    {
-      "id": "a0a0ac4f7f8426bdab1fb2828544fc19",
-      "title": "Anthropic CEO says open models just shift power",
-      "description": "Anthropic CEO Dario Amodei says regulation could also limit corporate power. He says open models alone would merely shift power to the players with the most computing power. The debate has erupted on X: Investor Gavin Baker, former White House advisor David Sacks, and Meta researcher Yann LeCun accuse Anthropic of using fear-mongering to gain a regulatory advantage. The Decoder.com airs on The Decoder.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2025/01/Amodei-WSJ-Interview-title.png",
-      "fullArticleLink": "https://the-decoder.com/anthropic-ceo-says-ai-centralizes-by-nature-and-open-models-just-shift-power-to-whoever-owns-the-chips/",
-      "type": "news",
-      "categories": [
-        "Hardware"
-      ],
-      "pubDate": "2026-08-18T13:08:27.398062Z"
-    },
-    {
-      "id": "89f9a699f7b860d9c37f31cab89b0c56",
-      "title": "AI\u2019s recursive self-improvement might not come so quickly",
-      "description": "Researchers say AI agents are not yet capable of conducting open-ended AI research. They found they could solve engineering problems but lacked the judgment and creativity to produce original research. The gap suggests that some of the hyped-up timelines for automating AI research may be running ahead of the evidence, the researchers say. The agents were capable of all the engineering required to conduct the research, but were unambiguously bad at carrying out the research itself, they say.",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/08/research-target2a.jpg?resize=1200,600",
-      "fullArticleLink": "https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware",
-        "Security",
-        "Startup"
-      ],
-      "pubDate": "2026-08-18T13:08:10.000437Z"
-    },
-    {
-      "id": "776665834bfa0c13a2f30ba777255af8",
-      "title": "We still don\u2019t know how people are really",
-      "description": "A new study shows that work use cases make up less of the picture than AI companies claim. The AI Observatory aggregated and analyzed real AI conversations with popular models like Claude and Gemini. The Observatory's intent is to provide independent sources of information for researchers and policymakers to assess how people are using generative AI. Stakeholders are currently making highly consequential decisions about AI\u2019s benefits and risks based on very limited data, says Anka Reuel.",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/08/arm-around2.jpg?resize=1200,600",
-      "fullArticleLink": "https://www.technologyreview.com/2026/08/18/1142226/how-people-use-ai/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Security",
-        "Startup"
-      ],
-      "pubDate": "2026-08-18T13:07:55.301988Z"
-    },
-    {
-      "id": "769cc1726b6893f754a4eed4e6670892",
-      "title": "Diagnosing and Mitigating Perception-Decision Misalignment in Omni-LLMs",
-      "description": "Omni-Large Language Models (Omni-LLMs) power complex multi-modal reasoning in applications like World Action Models and autonomous agents. However, their strong performance often masks a profound Perceptual-Decision Misalignment (PDM) where decisions remain unfaithful to multidimensional perceptions. We formalize Causal Modality Sensitivity (CMS), operationalized via a dual-lens framework: Answer Retention Rate (ARR) at the macro behavioral level and Logit Angular Discrepancy to track microscopic distribution shifts.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.14655",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Robotics"
-      ],
-      "pubDate": "2026-08-18T13:06:56.360658Z"
-    },
-    {
-      "id": "2619b937d31331c296b1c5eec58184a3",
-      "title": "A Systematic Study of Uncertainty-Aware Decoding with Rollback",
-      "description": "Prediction uncertainty is a widely adopted metric for quantifying model confidence. We study uncertainty-aware rollback decoding, an inference-time strategy that uses uncertainty signals to identify unreliable generation regions. We evaluate this framework on seven code LLMs, five code generation benchmarks, and eight token-level uncertainty signals under a unified decoding setup. Our results show that the complete rollback framework improves over equal-budget restart across the evaluated benchmarks and model settings.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.14653",
-      "type": "news",
-      "categories": [
-        "LLM"
-      ],
-      "pubDate": "2026-08-18T13:06:45.328876Z"
-    },
-    {
-      "id": "c07d8fd9a70d4fd5b140905262edd674",
-      "title": "Explaining Reinforcement Learning Decisions in Self-adaptive Systems",
-      "description": "Explanations using Alternative Realities for Reinforcement Learning (EARL) is a Python library to produce counterfactual explanations in RL settings. This library allows the user to produce explanations by exploring What-if scenarios to clarify agent behavior by comparing possible outcomes. EARL has been shown to be intuitive and user-friendly in psychology research, but have only recently been explored in RL, with existing implementations usually limited to toy examples and benchmarks.",
-      "imageUrl": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.14620",
-      "type": "news",
-      "categories": [
-        "Robotics"
-      ],
-      "pubDate": "2026-08-18T13:04:50.311197Z"
-    },
-    {
-      "id": "c40b085be6233c81eea23d020ea795ea",
-      "title": "LLaMA-70B on $60 GPUs . DumpsterCluster",
-      "description": "As AI datacenters retire functional GPUs, vast quantities of still capable accelerators enter secondary markets. We physically built a 128-GPU DumpsterCluster from scratch using only second-hand components and ran it for one year. At current market prices, the economic advantages are substantial. Older GPUs consume significantly more energy per token, making total cost of ownership favorable only in regions with inexpensive electricity. Second-hand systems can produce approximately 4x higher total carbon emissions per token for 8B models, and 40x for 70B models.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.14614",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware",
-        "Security"
-      ],
-      "pubDate": "2026-08-18T13:04:26.378614Z"
-    },
-    {
-      "id": "cfa13b8c02242acfe29fcdf2d0e3463b",
-      "title": "Forward Pass Domain Adaptation (Without Cross-Layer Backpropagation) Forward",
-      "description": "Forward-Pass-Only MLP training (FPO) adapts large language models without a backward pass through the model body. FPO achieves 2.7--3.2x the throughput of standard fine-tuning at 40% less peak training memory, while leaving off-domain benchmarks within seed-noise of baseline. No signal is propagated between layers, and no autograd graph is constructed at any point.",
-      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
-      "fullArticleLink": "https://arxiv.org/abs/2608.14563",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware"
-      ],
-      "pubDate": "2026-08-18T13:04:04.012428Z"
-    },
-    {
-      "id": "3869d85a4e52726e577ace975bca7362",
-      "title": "Stripe reportedly acquiring AI startup OpenRouter for more",
-      "description": "Stripe is reportedly acquiring AI startup OpenRouter for more than $7 billion. CEO had described the company as \"Stripe for AI\" CEO described the startup as \"stripe-for-AI\" The company offers access to over 400 AI models, has eight million users, and its CEO had called the company 'Stripes for AI' The company is reportedly valued at $1.3 billion.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/08/tokenization-1.png",
-      "fullArticleLink": "https://the-decoder.com/stripe-is-reportedly-acquiring-ai-startup-openrouter-for-more-than-7-billion/",
-      "type": "news",
-      "categories": [
-        "Startup"
-      ],
-      "pubDate": "2026-08-18T01:51:19.014958Z"
-    },
-    {
-      "id": "9c141f696414404ac904748fa7118aa8",
-      "title": "AI video market has bounced back from Sora's",
-      "description": "Netflix already uses AI in 300 of its 1,000 titles, and the startup Higgsfield now carries a $5.4 billion valuation. AI production companies like Promise are setting up shop around Hollywood's historic studios, using real-time backgrounds and other AI tools to cut film costs. What was once a tech demo has grown into its own industry, complete with valuations, job titles and fights over who gets a cut.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2024/03/sora_balloon_man-1200x675.png",
-      "fullArticleLink": "https://the-decoder.com/ai-video-market-has-bounced-back-from-soras-false-start/",
-      "type": "news",
-      "categories": [
-        "Startup"
-      ],
-      "pubDate": "2026-08-18T01:51:07.156270Z"
-    },
-    {
-      "id": "b53dd2f1460d05c0ca2149933722771e",
-      "title": "OpenAI signs record Ohio data center lease",
-      "description": "OpenAI has signed a 20-year lease for an 8-gigawatt data center in Ohio. Nvidia is guaranteeing up to $105 billion for the residual value of the facilities and becomes the exclusive chip supplier. Nine tech companies now hold around $3 trillion in AI commitments that don't appear on any balance sheet. According to the Wall Street Journal, nine tech companies hold around. $3 Trillion AI commitments.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/08/partner-promo-pack-logo-lockup-openai-sbenergy-5590550_-press-1920x1080-1.png",
-      "fullArticleLink": "https://the-decoder.com/openai-signs-record-ohio-data-center-lease-with-nvidia-backing-up-to-105-billion/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware"
-      ],
-      "pubDate": "2026-08-18T01:50:54.805218Z"
-    },
-    {
-      "id": "65fe89a27b6549e77feffcea7f24d28f",
-      "title": "Amazon destroys rare rare books for AI training",
-      "description": "Amazon buys books in bulk, scans them for AI training data, and destroys them in the process. Booksellers suspect that AI companies are trying to systematically scan every book by ISBN number. Anthropic bought books on marketplaces, cut off their spines, and digitized them. The practice is controversial because they destroy originals that may be irreplaceable, pulling knowledge off public shelves and locking it inside the closed AI models.",
-      "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/08/Destructive-Book-Training-1200x670.png",
-      "fullArticleLink": "https://the-decoder.com/airtag-reveals-how-amazon-destroys-rare-books-for-ai-training/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Hardware"
-      ],
-      "pubDate": "2026-08-18T01:50:39.851901Z"
-    },
-    {
-      "id": "dc51f568c245093ff38c4485e985800d",
-      "title": "What Flock\u2019s defenders are missing? Flockers are missing",
-      "description": "Flock announced some changes to its platform last week to prevent officers from using the platform for illegal or illegitimate purposes. The Washington Post recently identified 50 cases in which officers misused systems from Flock and its competitors, often to stalk and harass women. Flock's network works the way it does because of a series of decisions about what information to collect, who can search it, how long to keep it, and how widely to share it.",
-      "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/08/AP26153043646326.jpg?resize=1200,600",
-      "fullArticleLink": "https://www.technologyreview.com/2026/08/17/1142200/what-flocks-defenders-are-missing/",
-      "type": "news",
-      "categories": [
-        "LLM",
-        "Security",
-        "Startup"
-      ],
-      "pubDate": "2026-08-18T01:50:21.358858Z"
     }
   ]
 }
